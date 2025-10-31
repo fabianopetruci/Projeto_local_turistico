@@ -40,10 +40,6 @@ header {
   text-decoration: underline; /*adiciona sublinhado no hover, servindo como feedback visual de que o link é clicável.*/
 }
 
-body {
-  background-color: lightblue;
-}
-
 #hero {
   position: relative;
   min-height: 92vh;
@@ -168,4 +164,35 @@ body {
 .card-link:hover {
   /* Torna a borda visível apenas no hover */
   border-bottom-color: white;
+}
+
+#cidade {
+  position: relative;
+  min-height: 94vh;
+  background: url("assets/noite_centro_historico.jpg") center/cover no-repeat;
+  color: #fff;
+  display: flex;
+  align-items: flex-start;
+  border: 20px solid #156082;
+  }
+
+.texto-cidade {
+  width: 1920px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+  text-align: left;
+ }
+
+.texto-cidade h1 {
+  font-size: 60px;
+  line-height: 60px;
+  margin: 20px
+}
+
+.texto-cidade p {
+  font-size: 20px;
+  line-height: 20px;
 }
