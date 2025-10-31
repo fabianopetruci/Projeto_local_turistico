@@ -1,3 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  font-family: "Quicksand", sans-serif;
+  line-height: 150%;
+  color:white;
+}
+
+header {
+  background-color: #2859A5; /* cor da barra */
+  height: 60px;
+  width: 100%;
+}
+
+.navbar {
+  max-width: 1800px;
+  margin-right: 30px;
+  height: 100%; /*preenche toda a altura do header */
+  display: flex; /* transforma o elemento num contêiner flexível, permitindo alinhar e distribuir itens lado a lado com controle fácil de espaçamento e alinhamento. */
+  align-items: center;
+  justify-content:right; 
+ }
+
+.nav-links {
+  display: flex;
+  list-style: none; /*remove os marcadores (bolinhas) padrão das listas*/
+  gap: 2rem; /*cria espaço uniforme entre os itens do menu, sem precisar usar margens individuais.*/
+}
+
+.nav-links a {
+  color: white; /*cor dos links */
+  text-decoration: none; /*remove o sublinhado padrão dos links <a>, deixando o menu visualmente limpo.*/
+  font-weight: 500; /*dá peso médio à fonte */
+}
+
+.nav-links a:hover {
+  text-decoration: underline; /*adiciona sublinhado no hover, servindo como feedback visual de que o link é clicável.*/
+}
+
 body {
   background-color: lightblue;
+}
+
+#hero {
+  position: relative;
+  min-height: 92vh;
+  background: url("assets/bg.jpg") center/cover no-repeat;
+  color: #fff;
+  display: flex;
+  align-items: flex-start; /* alinha ao topo */
+}
+
+/* container principal do bloco */
+.logo-titulo {
+  width: 100%; 
+  max-width: 1920px; /* até o limite de 38,1 cm */
+  height: 223px; /* 5,91 cm */
+  display: flex;
+  gap: 0;
+  margin: 0 auto;
+}
+
+/* container da logo: 5,91 x 5,91 */
+.box-logo {
+  width: 223px; /* 5,91 cm */
+  height: 100%;
+  display: flex;
+  align-items: center; /* centraliza a imagem */
+  justify-content: center; /* centraliza a imagem */
+ }
+
+/* logo com altura fixa de 3,25 cm */
+.box-logo img {
+  height: 123px; /* 3,25 cm */
+  width: auto;
+ }
+
+/* container do título: 31,19 cm x 100% */
+.box-titulo {
+  width: 1697px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza horizontal */
+  justify-content: center; /* centraliza vertical */
+  text-align: center; /* h1 e p centralizados */
+ }
+
+.box-titulo h1 {
+  font-size: 60px;
+  line-height: 60px;
+  margin-bottom: 20px;
+}
+
+.box-titulo p {
+  font-size: 24px;
+  line-height: 24px;
+}
+
+#cards {
+  /* Posiciona a seção sobre o hero */
+  position: absolute;
+  bottom: 20px; /* Ajuste este valor para mover os cards para cima ou para baixo */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.cards-container {
+  /* Centraliza e define a largura do contêiner dos cards */
+  max-width: 1920px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  gap: 30px; /* Espaço entre os cards */
+  margin: 0 30px;
+}
+
+.card {
+  /* Estilo do card individual */
+  background-color: rgba(255, 255, 255, 0.2); /* Fundo branco semi-transparente */
+  padding: 40px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px); /* Efeito de vidro borrado */
+  flex: 1; /* Faz com que os cards se expandam igualmente */
+  min-width: 250px;
+}
+
+.card-content {
+  display: flex; /* Adiciona Flexbox */
+  flex-direction: column; /* Organiza os itens em coluna */
+  justify-content: space-between; /* Empurra o link para o fundo */
+  height: 100%; /* Garante que o conteúdo ocupe toda a altura */
+  text-align: center; /* Centraliza o texto horizontalmente */
+}
+
+.card-content h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card-content p {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.card-link {
+  /* Estilo do link/botão */
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  display: block;
+  padding: 10px 0;
+  
+  /* Borda transparente por padrão para evitar que o conteúdo pule */
+  border-bottom: 2px solid transparent; 
+  /* Transição suave para o efeito de hover */
+  transition: border-bottom-color 0.3s ease; 
+
+  margin: 0 auto;
+}
+
+.card-link:hover {
+  /* Torna a borda visível apenas no hover */
+  border-bottom-color: white;
 }
