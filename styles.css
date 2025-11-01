@@ -9,37 +9,56 @@
   color:white;
 }
 
-header {
-  background-color: #2859A5; /* cor da barra */
-  height: 60px;
-  width: 100%;
+body {
+  padding-top: 50px;
 }
 
-.navbar {
-  max-width: 1800px;
-  margin-right: 30px;
-  height: 100%; /*preenche toda a altura do header */
-  display: flex; /* transforma o elemento num contêiner flexível, permitindo alinhar e distribuir itens lado a lado com controle fácil de espaçamento e alinhamento. */
+/*===================================HEADER=====================================================*/
+/* Para a navbar ficar fixa, o header também precisa ser ajustado */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem 30px; /* Adicione padding para o conteúdo não grudar nas bordas */
+  background-color: #2859A5; /* Cor de fundo para a barra fixa */
+  z-index: 1000; /* Garante que a barra de navegação fique acima de outros conteúdos */
+  display: flex;
+  justify-content: space-between; /* Alinha o logo na esquerda e a navbar na direita */
   align-items: center;
-  justify-content:right; 
- }
+}
 
+/*===================================NAVBAR=====================================================*/
+.navbar {
+  /* Estas propriedades se tornam desnecessárias ou precisam de ajuste quando o header é fixo */
+  /* max-width: 1800px; <-- Remova */
+  /* margin-right: 30px; <-- Remova ou ajuste */
+  /* height: 100%; <-- Remova */
+  
+  /* Mantém as propriedades de flexbox para alinhar os links */
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Note: A propriedade correta seria 'justify-content: flex-end;' */
+}
+
+/* Resto do seu código para os links */
 .nav-links {
   display: flex;
-  list-style: none; /*remove os marcadores (bolinhas) padrão das listas*/
-  gap: 2rem; /*cria espaço uniforme entre os itens do menu, sem precisar usar margens individuais.*/
+  list-style: none; 
+  gap: 2rem;
 }
 
 .nav-links a {
-  color: white; /*cor dos links */
-  text-decoration: none; /*remove o sublinhado padrão dos links <a>, deixando o menu visualmente limpo.*/
-  font-weight: 500; /*dá peso médio à fonte */
+  color: white; 
+  text-decoration: none; 
+  font-weight: 500;
 }
 
 .nav-links a:hover {
-  text-decoration: underline; /*adiciona sublinhado no hover, servindo como feedback visual de que o link é clicável.*/
+  text-decoration: underline;
 }
 
+/*===================================HERO-SECTION==============================================*/
 #hero {
   position: relative;
   min-height: 92vh;
@@ -47,6 +66,7 @@ header {
   color: #fff;
   display: flex;
   align-items: flex-start; /* alinha ao topo */
+  scroll-margin-top: 60px;
 }
 
 /* container principal do bloco */
@@ -96,6 +116,7 @@ header {
   line-height: 24px;
 }
 
+/*===================================CARDS-SECTION=============================================*/
 #cards {
   /* Posiciona a seção sobre o hero */
   position: absolute;
@@ -106,7 +127,6 @@ header {
 }
 
 .cards-container {
-  /* Centraliza e define a largura do contêiner dos cards */
   max-width: 1920px;
   width: 100%;
   display: flex;
@@ -145,27 +165,22 @@ header {
   margin-bottom: 20px;
 }
 
-.card-link {
-  /* Estilo do link/botão */
+.card-link { /* Estilo do link/botão */
   color: white;
   text-decoration: none;
   font-weight: 700;
   display: block;
   padding: 10px 0;
-  
-  /* Borda transparente por padrão para evitar que o conteúdo pule */
-  border-bottom: 2px solid transparent; 
-  /* Transição suave para o efeito de hover */
-  transition: border-bottom-color 0.3s ease; 
-
+  border-bottom: 2px solid transparent; /* Borda transparente por padrão para evitar que o conteúdo pule */
+  transition: border-bottom-color 0.3s ease; /* Transição suave para o efeito de hover */
   margin: 0 auto;
 }
 
 .card-link:hover {
-  /* Torna a borda visível apenas no hover */
-  border-bottom-color: white;
+  border-bottom-color: white; /* Torna a borda visível apenas no hover */
 }
 
+/*===================================CIDADE-SECTION============================================*/
 #cidade {
   position: relative;
   min-height: 94vh;
@@ -174,10 +189,11 @@ header {
   display: flex;
   align-items: flex-start;
   border: 20px solid #156082;
+  scroll-margin-top: 40px;
   }
 
 .texto-cidade {
-  width: 1920px;
+  width: 100%;
   height: 100%;
   display: flex;
   flex-direction: column;
@@ -195,4 +211,98 @@ header {
 .texto-cidade p {
   font-size: 20px;
   line-height: 20px;
+}
+
+/*===================================PROGRAMAS-SECTION============================================*/
+#programas {
+    position: relative;
+    min-height: 94vh;
+    border: 20px solid #80350E;
+    background-color: #80350E;
+    color: #fff; /* Adicionado para garantir que o texto seja visível */
+
+    /* Usa flexbox para controlar o alinhamento de todo o conteúdo da seção */
+    display: flex; 
+    flex-direction: column; /* Empilha os elementos (título e galerias) verticalmente */
+    align-items: center; /* Centraliza todo o conteúdo da seção horizontalmente */
+    /* justify-content: center; <-- Se quiser centralizar verticalmente também, mas 'align-items: flex-start' do código original indica que não. */
+    scroll-margin-top: 40px;
+}
+
+.texto-programas {
+    margin-bottom: 30px;
+    width: 100%;
+    /* remove o 'height: 100%' que pode causar conflito com o flexbox do pai */
+    display: flex;
+    flex-direction: column; 
+    align-items: center; /* Centraliza horizontalmente o bloco de texto */
+    justify-content: center; 
+    text-align: center; /* CORREÇÃO: Centraliza as linhas de texto */
+}
+
+.texto-programas h1 {
+  font-size: 60px;
+  line-height: 60px;
+  margin: 20px
+}
+
+.texto-programas p {
+  font-size: 20px;
+  line-height: 20px;
+}
+
+/* Usando Grid ou Flexbox para os containers de galeria */
+.container-galerias-programas {
+    display: flex;
+    flex-direction: column; /* Empilha os containers top e bottom */
+    gap: 20px;
+    /* Adicionado para garantir que o container da galeria se centralize */
+    width: 100%;
+    align-items: center;
+}
+
+.container-galeria-top,
+.container-galeria-bottom {
+    display: flex;
+    justify-content: center; /* Centraliza os cards dentro do container */
+    gap: 20px; /* Espaço entre os cards */
+    flex-wrap: wrap; /* Permite que os cards quebrem linha em telas menores */
+    width: 100%; /* Garante que o container ocupe a largura total */
+}
+
+/* Estilo para cada card individual */
+.card-programa {
+    flex: 1 1 300px; /* Cresce e encolhe, com largura base de 300px */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center; /* CORREÇÃO: Centraliza o texto DENTRO do card */
+    max-width: 500px; /* Limite máximo para evitar que fiquem muito grandes */
+    background-color: #f8f8f8; /* Adicionado para contraste com o fundo */
+    color: #000; /* Adicionado para garantir que o texto seja visível */
+}
+
+.card-programa img {
+    width: 100%; /* Imagem ocupa toda a largura do card */
+    height: 160px; /* Altura fixa para consistência visual */
+    object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+}
+
+.card-programa p {
+    padding: 5px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Media query para telas menores (responsividade) */
+@media (max-width: 768px) {
+    .container-galeria-top,
+    .container-galeria-bottom {
+        flex-direction: column; /* Empilha os cards verticalmente em mobile */
+        align-items: center;
+    }
+    .card-programa {
+        max-width: 90%; /* Ocupa quase toda a largura da tela mobile */
+    }
 }

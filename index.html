@@ -13,6 +13,7 @@
   <header>
   <nav class="navbar">
     <ul class="nav-links"> <!--cria a lista com os links de navegação da navbar-->
+      <li><a href="#hero">Início</a></li>
       <li><a href="#cidade">A cidade</a></li>
       <li><a href="#programas">Programas</a></li>
       <li><a href="#gastronomia">Gastronomia</a></li>
@@ -20,7 +21,7 @@
     </ul>
   </nav>
   </header>
-  <section id="hero">
+  <section id="hero"> <!--========================================HERO-SECTION=================================-->
   <div class="logo-titulo">
     <div class="box-logo">
       <img src="assets/logo.png" alt="Logo Voyaz Turismo">
@@ -31,7 +32,7 @@
     </div>
   </div>
 </section> 
-<section id="cards">
+<section id="cards"> <!--=========================================CARDS-SETION=================================-->
   <div class="cards-container">
     <div class="card">
       <div class="card-content">
@@ -56,10 +57,51 @@
     </div>
   </div>
 </section>
-<section id="cidade">
+<section id="cidade"> <!--========================================CIDADE-SECTION===============================-->
   <div class="texto-cidade">
     <h1>A cidade</h1>
     <p>São Luís, a encantadora capital do Maranhão, é um tesouro cultural e arquitetônico, reconhecida <br> como Patrimônio Mundial pela UNESCO. Conhecida como a "Ilha do Amor", ela cativa com seu <br> centro histórico rico em casarões coloniais e fachadas de azulejos portugueses. Além da beleza, a <br> cidade pulsa com uma cultura vibrante, embalada pelo ritmo do reggae e pelas festas populares, <br> como o Bumba Meu Boi. Um destino que combina história, arte e um caloroso abraço maranhense.</p>
+  </div>
+</section>
+<section id="programas"> <!--=====================================PROGRAMAS-SECTION============================-->
+  <div class="texto-programas"> <!--------------------container 1 texto geral-->
+    <h1>Programas</h1>
+    <!-- Removido o <br> para melhor responsividade. O CSS deve gerenciar a quebra de linha. -->
+    <p>Descubra a alma de São Luís. De passeios pelo centro histórico e sua arquitetura fascinante, a imersões na cultura do reggae e nos sabores locais, nossos programas foram criados para que você viva a Ilha do Amor de forma completa e inesquecível.</p>
+  </div>
+  <div class="container-galerias-programas"> <!----container 2 + 3---------->
+    <div class="container-galeria-top"> <!---------container 2 galeria------>
+      <div class="card-programa">
+        <img src="assets/rua_giz.jpg" alt="Rua do Giz, Centro Histórico de São Luís. Casarões coloniais coloridos e rua de paralelepípedos.">
+        <p>Explore o centro histórico, Patrimônio Mundial da UNESCO, e encante-se com a arquitetura colonial e os casarões de azulejos.</p>
+      </div>
+      <div class="card-programa">
+        <img src="assets/bumba_boi.jpg" alt="Apresentação cultural de Bumba Meu Boi no Maranhão, com pessoas vestindo trajes coloridos e tradicionais.">
+        <!-- Correção de tag de fechamento de <p> para </p> -->
+        <p>Mergulhe na rica cultura maranhense, com o vibrante ritmo do reggae e a tradição do Bumba Meu Boi, Patrimônio Cultural Imaterial da Humanidade</p>
+      </div>
+      <div class="card-programa">
+        <img src="assets/passeio_barco.jpg" alt="Passeio de catamarã na Baía de São Marcos ao pôr do sol, com vista para a orla e o centro histórico de São Luís.">
+        <!-- Correção de tag de fechamento de <p> para </p> -->
+        <p>Embarque em um relaxante passeio de catamarã pela Baía de São Marcos. Contemple a vista do mar, da orla e do Centro Histórico sob uma perspectiva única, especialmente ao pôr do sol.</p>
+      </div>
+    </div>
+    <div class="container-galeria-bottom"> <!--container 3 galeria--->
+      <div class="card-programa">
+        <img src="assets/praia_calhau.jpg" alt="Vista da Praia do Calhau ou Ponta D'Areia em São Luís, com mar, areia e pessoas relaxando.">
+        <p>Relaxe nas praias de São Luís, como Ponta D'Areia, e aprecie o pôr do sol na Lagoa da Jansen, o ponto ideal para lazer e vida noturna.</p>
+      </div>
+      <div class="card-programa">
+        <img src="assets/artesanato.jpg" alt="Exposição de artesanato maranhense no Ceprama, incluindo peças de buriti e representações do bumba meu boi.">
+        <!-- Correção de tag de fechamento de <p> para </p> -->
+        <p>Descubra a riqueza do artesanato maranhense no Ceprama, onde cores e tradições se encontram em peças únicas, do buriti ao bumba meu boi.</p>
+      </div>
+      <div class="card-programa">
+        <img src="assets/parque_botanico.jpg" alt="Trilha em mata preservada no Parque Botânico da Vale em São Luís, ambiente natural e tranquilo.">
+        <!-- Correção de tag de fechamento de <p> para </p> -->
+        <p>Busque tranquilidade no Parque Botânico da Vale, um refúgio natural com trilhas em mata preservada, orquidário e muito espaço para relaxar em meio à natureza</p>
+      </div>
+    </div>
   </div>
 </section>
 </body>
