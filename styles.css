@@ -285,7 +285,7 @@ header {
 
 .card-programa img {
     width: 100%; /* Imagem ocupa toda a largura do card */
-    height: 160px; /* Altura fixa para consistência visual */
+    height: 140px; /* Altura fixa para consistência visual */
     object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
 }
 
@@ -313,25 +313,21 @@ header {
     min-height: 94vh;
     border: 20px solid #426E43;
     background-color: #426E43;
-    color: #fff; /* Adicionado para garantir que o texto seja visível */
-
-    /* Usa flexbox para controlar o alinhamento de todo o conteúdo da seção */
+    color: #fff;
     display: flex; 
-    flex-direction: column; /* Empilha os elementos (título e galerias) verticalmente */
-    align-items: center; /* Centraliza todo o conteúdo da seção horizontalmente */
-    /* justify-content: center; <-- Se quiser centralizar verticalmente também, mas 'align-items: flex-start' do código original indica que não. */
+    flex-direction: column; 
+    align-items: center; 
     scroll-margin-top: 40px;
 }
 
 .texto-gastronomia {
     margin-bottom: 30px;
     width: 100%;
-    /* remove o 'height: 100%' que pode causar conflito com o flexbox do pai */
     display: flex;
     flex-direction: column; 
-    align-items: center; /* Centraliza horizontalmente o bloco de texto */
+    align-items: center; 
     justify-content: center; 
-    text-align: left; /* alinha à esquerda */
+    text-align: left; 
 }
 
 .texto-gastronomia h1 {
@@ -361,16 +357,17 @@ header {
     border-radius: 8px;
     overflow: hidden;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    text-align: center; /* CORREÇÃO: Centraliza o texto DENTRO do card */
-    max-width: 500px; /* Limite máximo para evitar que fiquem muito grandes */
-    background-color: #f8f8f8; /* Adicionado para contraste com o fundo */
-    color: #000; /* Adicionado para garantir que o texto seja visível */
+    text-align: center; 
+    max-width: 500px; 
+    height: 350px;
+    background-color: #f8f8f8; 
+    color: #000; 
 }
 
 .card-gastronomia img {
-    width: 100%; /* Imagem ocupa toda a largura do card */
-    height: 160px; /* Altura fixa para consistência visual */
-    object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
 }
 
 .card-gastronomia p {
@@ -381,10 +378,89 @@ header {
 
 @media (max-width: 768px) {
     .container-galerias-gastronomia {
-        flex-direction: column; /* Empilha os cards verticalmente em mobile */
+        flex-direction: column; 
         align-items: center;
     }
     .card-gastronomia {
-        max-width: 90%; /* Ocupa quase toda a largura da tela mobile */
+        max-width: 90%; 
+    }
+}
+
+/*===================================ATRACOES-SECTION============================================*/
+#atracoes {
+    position: relative;
+    min-height: 94vh;
+    border: 20px solid #78206E;
+    background-color: #78206E;
+    color: #fff;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    scroll-margin-top: 40px;
+}
+
+.texto-atracoes {
+    margin-bottom: 30px;
+    width: 100%;
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: left; 
+}
+
+.texto-atracoes h1 {
+  font-size: 60px;
+  line-height: 60px;
+  margin: 20px
+}
+
+.texto-atracoes p {
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.container-galerias-atracoes {
+    display: flex;
+    flex-direction: row; 
+    gap: 20px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card-atracoes {
+    flex: 1 1 300px; /* Cresce e encolhe, com largura base de 300px */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center; 
+    max-width: 500px; 
+    height: 350px;
+    background-color: #f8f8f8; 
+    color: #000; 
+}
+
+.card-atracoes img {
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+}
+
+.card-atracoes p {
+    padding: 5px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+    .container-galerias-atracoes {
+        flex-direction: column; 
+        align-items: center;
+    }
+    .card-atracoes {
+        max-width: 90%; 
     }
 }
