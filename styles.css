@@ -21,7 +21,7 @@ header {
   left: 0;
   width: 100%;
   padding: 1rem 30px; /* Adicione padding para o conteúdo não grudar nas bordas */
-  background-color: #2859A5; /* Cor de fundo para a barra fixa */
+  background-color:#11424F; /* Cor de fundo para a barra fixa */
   z-index: 1000; /* Garante que a barra de navegação fique acima de outros conteúdos */
   display: flex;
   justify-content: space-between; /* Alinha o logo na esquerda e a navbar na direita */
@@ -463,4 +463,120 @@ header {
     .card-atracoes {
         max-width: 90%; 
     }
+}
+
+/*===================================RESERVAS-SECTION============================================*/
+/*#atracoes {
+    position: relative;
+    min-height: 94vh;
+    border: 20px solid #78206E;
+    background-color: #78206E;
+    color: #fff;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    scroll-margin-top: 40px;*/
+
+#reservas {
+  position: relative;
+  background-color: #11424F; /* fundo escuro igual o que tu usou no rodapé */
+  color: #FFF;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.reservas-container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* título */
+.reservas-container h1 {
+  text-align: center;
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+/* bloco com img + texto + contato */
+.reservas-conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1fr 300px;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* imagem */
+.reservas-img img {
+  width: 100%;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.reservas-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza o botão e o texto */
+}
+
+/* texto e botão */
+.reservas-texto p {
+  font-size: 20px;
+  line-height: 1.5rem;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.btn-reservar {
+  display: inline-block;
+  background-color: #FFF;
+  color: #000;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-reservar:hover {
+  background-color: #E9E9E9;
+}
+
+/* card de contato */
+.reservas-contatos {
+  background-color: rgba(255,255,255,0.06);
+  padding: 2rem;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.reservas-contatos h3 {
+  margin-bottom: 1.2rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.reservas-contatos p {
+  line-height: 1.4rem;
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+}
+
+/* mobile */
+@media(max-width: 960px){
+  .reservas-conteudo {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .reserva-img,
+  .reservas-texto,
+  .reservas-contatos {
+    margin: 0 auto;
+  }
+
+  .reservas-contatos {
+    max-width: 400px;
+  }
 }
