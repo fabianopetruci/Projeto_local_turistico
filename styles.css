@@ -237,7 +237,7 @@ header {
     flex-direction: column; 
     align-items: center; /* Centraliza horizontalmente o bloco de texto */
     justify-content: center; 
-    text-align: center; /* CORREÇÃO: Centraliza as linhas de texto */
+    text-align: left; /* alinha à esquerda */
 }
 
 .texto-programas h1 {
@@ -303,6 +303,88 @@ header {
         align-items: center;
     }
     .card-programa {
+        max-width: 90%; /* Ocupa quase toda a largura da tela mobile */
+    }
+}
+
+/*===================================GASTRONOMIA-SECTION============================================*/
+#gastronomia {
+    position: relative;
+    min-height: 94vh;
+    border: 20px solid #426E43;
+    background-color: #426E43;
+    color: #fff; /* Adicionado para garantir que o texto seja visível */
+
+    /* Usa flexbox para controlar o alinhamento de todo o conteúdo da seção */
+    display: flex; 
+    flex-direction: column; /* Empilha os elementos (título e galerias) verticalmente */
+    align-items: center; /* Centraliza todo o conteúdo da seção horizontalmente */
+    /* justify-content: center; <-- Se quiser centralizar verticalmente também, mas 'align-items: flex-start' do código original indica que não. */
+    scroll-margin-top: 40px;
+}
+
+.texto-gastronomia {
+    margin-bottom: 30px;
+    width: 100%;
+    /* remove o 'height: 100%' que pode causar conflito com o flexbox do pai */
+    display: flex;
+    flex-direction: column; 
+    align-items: center; /* Centraliza horizontalmente o bloco de texto */
+    justify-content: center; 
+    text-align: left; /* alinha à esquerda */
+}
+
+.texto-gastronomia h1 {
+  font-size: 60px;
+  line-height: 60px;
+  margin: 20px
+}
+
+.texto-gastronomia p {
+  font-size: 20px;
+  line-height: 20px;
+}
+
+.container-galerias-gastronomia {
+    display: flex;
+    flex-direction: row; 
+    gap: 20px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card-gastronomia {
+    flex: 1 1 300px; /* Cresce e encolhe, com largura base de 300px */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center; /* CORREÇÃO: Centraliza o texto DENTRO do card */
+    max-width: 500px; /* Limite máximo para evitar que fiquem muito grandes */
+    background-color: #f8f8f8; /* Adicionado para contraste com o fundo */
+    color: #000; /* Adicionado para garantir que o texto seja visível */
+}
+
+.card-gastronomia img {
+    width: 100%; /* Imagem ocupa toda a largura do card */
+    height: 160px; /* Altura fixa para consistência visual */
+    object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+}
+
+.card-gastronomia p {
+    padding: 5px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+    .container-galerias-gastronomia {
+        flex-direction: column; /* Empilha os cards verticalmente em mobile */
+        align-items: center;
+    }
+    .card-gastronomia {
         max-width: 90%; /* Ocupa quase toda a largura da tela mobile */
     }
 }
