@@ -465,24 +465,13 @@ header {
     }
 }
 
-/*===================================RESERVAS-SECTION============================================*/
-/*#atracoes {
-    position: relative;
-    min-height: 94vh;
-    border: 20px solid #78206E;
-    background-color: #78206E;
-    color: #fff;
-    display: flex; 
-    flex-direction: column; 
-    align-items: center; 
-    scroll-margin-top: 40px;*/
-
 #reservas {
   position: relative;
   background-color: #11424F; /* fundo escuro igual o que tu usou no rodapé */
   color: #FFF;
-  padding-top: 4rem;
-  padding-bottom: 4rem;
+  padding-top: 1.3rem;
+  padding-bottom: 1.3rem;
+  scroll-margin-top: 40px;
 }
 
 .reservas-container {
@@ -578,5 +567,106 @@ header {
 
   .reservas-contatos {
     max-width: 400px;
+  }
+}
+
+/*======================================FOOTER============================================*/
+.site-footer{
+  background: #113C43; /* tom ligeiramente diferente da seção acima */
+  color: #EAF2F3;
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer-container{
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 2rem 2rem 1.5rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr; /* logo maior */
+  gap: 2rem;
+}
+
+.footer-col h4{
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.footer-col ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li{ margin: .55rem 0; }
+
+.footer-col a{
+  color: #D7E6E8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-col a i {
+  margin-right: .5rem;
+}
+
+.footer-col a:hover{
+  text-decoration: underline;
+}
+
+.footer-brand .footer-logo{
+  width: 170px;            /* ajuste conforme teu SVG/PNG */
+  height: auto;
+  margin-bottom: 1.2rem;
+}
+
+.footer-mission{
+  max-width: 540px;
+  line-height: 1.6;
+  color: #E0EEF0;
+}
+
+/* barra inferior */
+.footer-bottom{
+  border-top: 1px solid rgba(255,255,255,.08);
+  background: #0F3640;
+}
+
+.footer-bottom-container{
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: .6rem 2rem .9rem;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.footer-bottom-container a{
+  color: #D7E6E8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-bottom-container a:hover{
+  text-decoration: underline;
+}
+
+/* responsivo */
+@media (max-width: 1024px){
+  .footer-container{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 640px){
+  .footer-container{
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: left;
+  }
+  .footer-bottom-container{
+    grid-template-columns: 1fr;
+    gap: .75rem;
+    text-align: center;
   }
 }
